@@ -32,37 +32,37 @@
 
       <nav class="header__menu" id="menu">
         <div class="header__item">
-          <a href="#" class="header__link">Nosotros</a>
+          <a href="#nosotros" class="header__link">Nosotros</a>
           <ul class="header__dropdown">
-            <li><a href="#" class="header__dropdown-link">Quiénes somos</a></li>
-            <li><a href="#" class="header__dropdown-link">Noticias</a></li>
-            <li><a href="#" class="header__dropdown-link">Trabaja con nosotros</a></li>
+            <li><a href="#nosotros" class="header__dropdown-link">Quiénes somos</a></li>
+            <li><a href="#nosotros" class="header__dropdown-link">Noticias</a></li>
+            <li><a href="#nosotros" class="header__dropdown-link">Trabaja con nosotros</a></li>
           </ul>
         </div>
         <div class="header__item">
           <a href="#categorias" class="header__link">Productos</a>
           <ul class="header__dropdown">
-            <li><a href="#categorias" class="header__dropdown-link">Agua fría</a></li>
-            <li><a href="#categorias" class="header__dropdown-link">Agua caliente</a></li>
-            <li><a href="#categorias" class="header__dropdown-link">Desagüe</a></li>
-            <li><a href="#categorias" class="header__dropdown-link">Accesorios</a></li>
-            <li><a href="#categorias" class="header__dropdown-link">Eléctrica</a></li>
+            <li><a href="#agua-fria" class="header__dropdown-link">Agua fría</a></li>
+            <li><a href="#agua-caliente" class="header__dropdown-link">Agua caliente</a></li>
+            <li><a href="#desague" class="header__dropdown-link">Desagüe</a></li>
+            <li><a href="#accesorios" class="header__dropdown-link">Accesorios</a></li>
+            <li><a href="#electrica" class="header__dropdown-link">Eléctrica</a></li>
           </ul>
         </div>
         <div class="header__item">
-          <a href="#" class="header__link">Información técnica</a>
+          <a href="#informacion" class="header__link">Información técnica</a>
           <ul class="header__dropdown">
-            <li><a href="#" class="header__dropdown-link">Catálogos</a></li>
-            <li><a href="#" class="header__dropdown-link">Capacitación</a></li>
-            <li><a href="#" class="header__dropdown-link">Asistencia técnica</a></li>
+            <li><a href="#informacion" class="header__dropdown-link">Catálogos</a></li>
+            <li><a href="#informacion" class="header__dropdown-link">Capacitación</a></li>
+            <li><a href="#informacion" class="header__dropdown-link">Asistencia técnica</a></li>
           </ul>
         </div>
         <div class="header__item">
-          <a href="#" class="header__link">Vender</a>
+          <a href="#vender" class="header__link">Vender</a>
           <ul class="header__dropdown">
-            <li><a href="#" class="header__dropdown-link">Publicar producto</a></li>
-            <li><a href="#" class="header__dropdown-link">Mis ventas</a></li>
-            <li><a href="#" class="header__dropdown-link">Mi tienda</a></li>
+            <li><a href="#vender" class="header__dropdown-link">Publicar producto</a></li>
+            <li><a href="#vender" class="header__dropdown-link">Mis ventas</a></li>
+            <li><a href="#vender" class="header__dropdown-link">Mi tienda</a></li>
           </ul>
         </div>
         <div class="header__item">
@@ -136,7 +136,7 @@
             <div class="card__body">
               <h3 class="card__title">Agua fría</h3>
               <p class="card__text">Tuberías y conexiones para redes de agua potable.</p>
-              <a href="#" class="card__link">Ver productos</a>
+              <a href="#agua-fria" class="card__link">Ver productos</a>
               <button class="card__button" type="button">Agregar al carrito</button>
             </div>
           </article>
@@ -151,7 +151,7 @@
             <div class="card__body">
               <h3 class="card__title">Agua caliente</h3>
               <p class="card__text">Resistentes al calor para duchas y termotanques.</p>
-              <a href="#" class="card__link">Ver productos</a>
+              <a href="#agua-caliente" class="card__link">Ver productos</a>
               <button class="card__button" type="button">Agregar al carrito</button>
             </div>
           </article>
@@ -168,7 +168,7 @@
             <div class="card__body">
               <h3 class="card__title">Desagüe</h3>
               <p class="card__text">Tubos, codos y tees para sistemas sanitarios.</p>
-              <a href="#" class="card__link">Ver productos</a>
+              <a href="#desague" class="card__link">Ver productos</a>
               <button class="card__button" type="button">Agregar al carrito</button>
             </div>
           </article>
@@ -185,7 +185,7 @@
             <div class="card__body">
               <h3 class="card__title">Accesorios</h3>
               <p class="card__text">Grifos, llaves y complementos para tu baño y cocina.</p>
-              <a href="#" class="card__link">Ver productos</a>
+              <a href="#accesorios" class="card__link">Ver productos</a>
               <button class="card__button" type="button">Agregar al carrito</button>
             </div>
           </article>
@@ -203,12 +203,171 @@
             <div class="card__body">
               <h3 class="card__title">Eléctrica</h3>
               <p class="card__text">Cajas, canaletas y accesorios para instalaciones.</p>
-              <a href="#" class="card__link">Ver productos</a>
+              <a href="#electrica" class="card__link">Ver productos</a>
               <button class="card__button" type="button">Agregar al carrito</button>
             </div>
           </article>
 
           <p class="categories__empty" id="emptyMessage" hidden>No se encontraron productos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="productos">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Nuestros productos</h2>
+          <p class="section__subtitle">Precios de ejemplo en bolivianos</p>
+        </div>
+
+        <div class="products__group" id="agua-fria">
+          <h3 class="products__title products__title--cold">Agua fría</h3>
+          <div class="products__grid">
+            <article class="product">
+              <h4 class="product__name">Tubo PVC 1/2" x 6 m</h4>
+              <p class="product__spec">Para redes de agua potable a presión.</p>
+              <p class="product__price">Bs. 38</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+            <article class="product">
+              <h4 class="product__name">Codo 90° 1/2"</h4>
+              <p class="product__spec">Cambia la dirección de la tubería.</p>
+              <p class="product__price">Bs. 3</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+            <article class="product">
+              <h4 class="product__name">Tee 1/2"</h4>
+              <p class="product__spec">Permite sacar una derivación.</p>
+              <p class="product__price">Bs. 4</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+            <article class="product">
+              <h4 class="product__name">Unión universal 1/2"</h4>
+              <p class="product__spec">Se desarma sin cortar el tubo.</p>
+              <p class="product__price">Bs. 12</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+          </div>
+        </div>
+
+        <div class="products__group" id="agua-caliente">
+          <h3 class="products__title products__title--hot">Agua caliente</h3>
+          <div class="products__grid">
+            <article class="product">
+              <h4 class="product__name">Tubo CPVC 1/2" x 3 m</h4>
+              <p class="product__spec">Resiste altas temperaturas.</p>
+              <p class="product__price">Bs. 45</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+            <article class="product">
+              <h4 class="product__name">Codo CPVC 90° 1/2"</h4>
+              <p class="product__spec">Para duchas y termotanques.</p>
+              <p class="product__price">Bs. 5</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+            <article class="product">
+              <h4 class="product__name">Tee CPVC 1/2"</h4>
+              <p class="product__spec">Derivación para agua caliente.</p>
+              <p class="product__price">Bs. 6</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+            <article class="product">
+              <h4 class="product__name">Adaptador CPVC a rosca</h4>
+              <p class="product__spec">Une la tubería con grifos y llaves.</p>
+              <p class="product__price">Bs. 7</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+          </div>
+        </div>
+
+        <div class="products__group" id="desague">
+          <h3 class="products__title products__title--sewer">Desagüe</h3>
+          <div class="products__grid">
+            <article class="product">
+              <h4 class="product__name">Tubo desagüe 4" x 3 m</h4>
+              <p class="product__spec">Para sistemas sanitarios y cloacales.</p>
+              <p class="product__price">Bs. 85</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+            <article class="product">
+              <h4 class="product__name">Codo 90° 4"</h4>
+              <p class="product__spec">Cambia la dirección del desagüe.</p>
+              <p class="product__price">Bs. 18</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+            <article class="product">
+              <h4 class="product__name">Tee sanitaria 4"</h4>
+              <p class="product__spec">Une dos líneas de desagüe.</p>
+              <p class="product__price">Bs. 25</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+            <article class="product">
+              <h4 class="product__name">Sifón 2"</h4>
+              <p class="product__spec">Evita los malos olores en lavaderos.</p>
+              <p class="product__price">Bs. 22</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+          </div>
+        </div>
+
+        <div class="products__group" id="accesorios">
+          <h3 class="products__title products__title--accessories">Accesorios</h3>
+          <div class="products__grid">
+            <article class="product">
+              <h4 class="product__name">Grifo de lavamanos</h4>
+              <p class="product__spec">Acabado cromado, con rosca de 1/2".</p>
+              <p class="product__price">Bs. 60</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+            <article class="product">
+              <h4 class="product__name">Llave de paso 1/2"</h4>
+              <p class="product__spec">Corta el agua de un solo giro.</p>
+              <p class="product__price">Bs. 35</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+            <article class="product">
+              <h4 class="product__name">Cinta teflón</h4>
+              <p class="product__spec">Sella las uniones roscadas.</p>
+              <p class="product__price">Bs. 5</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+            <article class="product">
+              <h4 class="product__name">Pegamento PVC 125 ml</h4>
+              <p class="product__spec">Para unir tubos y conexiones.</p>
+              <p class="product__price">Bs. 28</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+          </div>
+        </div>
+
+        <div class="products__group" id="electrica">
+          <h3 class="products__title products__title--electric">Eléctrica</h3>
+          <div class="products__grid">
+            <article class="product">
+              <h4 class="product__name">Caja rectangular</h4>
+              <p class="product__spec">Para empotrar interruptores y tomas.</p>
+              <p class="product__price">Bs. 6</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+            <article class="product">
+              <h4 class="product__name">Canaleta 20 x 10 mm</h4>
+              <p class="product__spec">Oculta y protege los cables.</p>
+              <p class="product__price">Bs. 15</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+            <article class="product">
+              <h4 class="product__name">Tomacorriente doble</h4>
+              <p class="product__spec">Con conexión a tierra.</p>
+              <p class="product__price">Bs. 18</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+            <article class="product">
+              <h4 class="product__name">Interruptor simple</h4>
+              <p class="product__spec">Para encender y apagar la luz.</p>
+              <p class="product__price">Bs. 12</p>
+              <button class="card__button" type="button">Agregar al carrito</button>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -230,6 +389,39 @@
         <div class="features__item">
           <strong class="features__number">7 días</strong>
           <span class="features__label">Atención a la semana</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="info" id="nosotros">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Quiénes somos</h2>
+          <p class="section__subtitle">Tu ferretería de confianza</p>
+        </div>
+        <p class="info__text">Emporio es una ferretería dedicada a la compra y venta de tuberías, conexiones y accesorios. Te ayudamos a elegir los materiales correctos para tu hogar o tu obra.</p>
+      </div>
+    </section>
+
+    <section class="info info--soft" id="informacion">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Información técnica</h2>
+          <p class="section__subtitle">Catálogos, capacitación y asistencia</p>
+        </div>
+        <p class="info__text">Consulta nuestros catálogos y pide asesoría para elegir medidas, materiales y la mejor forma de instalar cada producto.</p>
+      </div>
+    </section>
+
+    <section class="info" id="vender">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">¿Quieres vender con nosotros?</h2>
+          <p class="section__subtitle">Publica tus productos de ferretería</p>
+        </div>
+        <p class="info__text">Llega a más clientes con tus tuberías, conexiones y accesorios. Escríbenos y te explicamos cómo empezar.</p>
+        <div class="info__actions">
+          <a href="https://wa.me/59170000000" target="_blank" rel="noopener" class="button button--primary">Quiero vender</a>
         </div>
       </div>
     </section>
@@ -259,20 +451,20 @@
       <div class="footer__column">
         <h4 class="footer__title">Productos</h4>
         <ul class="footer__list">
-          <li><a href="#categorias" class="footer__link">Agua fría</a></li>
-          <li><a href="#categorias" class="footer__link">Agua caliente</a></li>
-          <li><a href="#categorias" class="footer__link">Desagüe</a></li>
-          <li><a href="#categorias" class="footer__link">Accesorios</a></li>
-          <li><a href="#categorias" class="footer__link">Eléctrica</a></li>
+          <li><a href="#agua-fria" class="footer__link">Agua fría</a></li>
+          <li><a href="#agua-caliente" class="footer__link">Agua caliente</a></li>
+          <li><a href="#desague" class="footer__link">Desagüe</a></li>
+          <li><a href="#accesorios" class="footer__link">Accesorios</a></li>
+          <li><a href="#electrica" class="footer__link">Eléctrica</a></li>
         </ul>
       </div>
       <div class="footer__column">
         <h4 class="footer__title">Empresa</h4>
         <ul class="footer__list">
-          <li><a href="#" class="footer__link">Nosotros</a></li>
-          <li><a href="#" class="footer__link">Catálogos</a></li>
-          <li><a href="#" class="footer__link">Vender</a></li>
-          <li><a href="#" class="footer__link">Trabaja con nosotros</a></li>
+          <li><a href="#nosotros" class="footer__link">Nosotros</a></li>
+          <li><a href="#informacion" class="footer__link">Catálogos</a></li>
+          <li><a href="#vender" class="footer__link">Vender</a></li>
+          <li><a href="#nosotros" class="footer__link">Trabaja con nosotros</a></li>
         </ul>
       </div>
       <div class="footer__column">

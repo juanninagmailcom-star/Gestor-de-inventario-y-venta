@@ -33,3 +33,102 @@
   color: var(--muted);
   text-align: center;
 }
+
+.products {
+  padding: 20px 0 60px;
+}
+
+.products__group {
+  margin-bottom: 50px;
+}
+
+.products__title {
+  margin-bottom: 20px;
+  padding-left: 14px;
+  border-left: 6px solid var(--red);
+  color: var(--blue-text);
+  font-size: 24px;
+}
+
+.products__title--cold {
+  border-color: #2f6fd1;
+}
+
+.products__title--hot {
+  border-color: #e0b97a;
+}
+
+.products__title--sewer {
+  border-color: #3cb878;
+}
+
+.products__title--accessories {
+  border-color: #8c8c8c;
+}
+
+.products__title--electric {
+  border-color: #f7c21d;
+}
+
+.products__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background-color: var(--surface);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px var(--shadow);
+}
+
+.product__name {
+  margin-bottom: 6px;
+  color: var(--blue-text);
+  font-size: 16px;
+}
+
+.product__spec {
+  flex: 1;
+  margin-bottom: 14px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.product__price {
+  margin-bottom: 14px;
+  color: var(--red);
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.info {
+  padding: 70px 0;
+}
+
+.info--soft {
+  background-color: var(--soft);
+}
+
+.info__text {
+  max-width: 700px;
+  margin: 0 auto;
+  color: var(--muted);
+  line-height: 1.7;
+  text-align: center;
+}
+
+.info__actions {
+  margin-top: 24px;
+  text-align: center;
+}
