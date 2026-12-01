@@ -1,6 +1,5 @@
 const root = document.documentElement;
 const toggle = document.getElementById("themeToggle");
-const burger = document.getElementById("burger");
 const menu = document.getElementById("menu");
 const searchInput = document.getElementById("searchInput");
 const cartCount = document.getElementById("cartCount");
@@ -31,10 +30,6 @@ toggle.addEventListener("click", function () {
   root.dataset.theme = isDark() ? "light" : "dark";
   localStorage.setItem("theme", root.dataset.theme);
   updateLabel();
-});
-
-burger.addEventListener("click", function () {
-  menu.classList.toggle("header__menu--open");
 });
 
 menu.querySelectorAll("a").forEach(function (link) {
