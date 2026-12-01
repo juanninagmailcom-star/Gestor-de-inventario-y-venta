@@ -28,7 +28,9 @@
         </span>
       </a>
 
-      <nav class="header__menu">
+      <button class="header__burger" type="button" id="burger" aria-label="Abrir menú">☰ Menú</button>
+
+      <nav class="header__menu" id="menu">
         <div class="header__item">
           <a href="#" class="header__link">Nosotros</a>
           <ul class="header__dropdown">
@@ -40,11 +42,11 @@
         <div class="header__item">
           <a href="#categorias" class="header__link">Productos</a>
           <ul class="header__dropdown">
-            <li><a href="#" class="header__dropdown-link">Agua fría</a></li>
-            <li><a href="#" class="header__dropdown-link">Agua caliente</a></li>
-            <li><a href="#" class="header__dropdown-link">Desagüe</a></li>
-            <li><a href="#" class="header__dropdown-link">Accesorios</a></li>
-            <li><a href="#" class="header__dropdown-link">Eléctrica</a></li>
+            <li><a href="#categorias" class="header__dropdown-link">Agua fría</a></li>
+            <li><a href="#categorias" class="header__dropdown-link">Agua caliente</a></li>
+            <li><a href="#categorias" class="header__dropdown-link">Desagüe</a></li>
+            <li><a href="#categorias" class="header__dropdown-link">Accesorios</a></li>
+            <li><a href="#categorias" class="header__dropdown-link">Eléctrica</a></li>
           </ul>
         </div>
         <div class="header__item">
@@ -70,13 +72,13 @@
 
       <div class="header__actions">
         <form class="header__search" onsubmit="return false">
-          <input type="text" class="header__search-input" placeholder="Buscar...">
+          <input type="text" class="header__search-input" id="searchInput" placeholder="Buscar...">
           <button type="submit" class="header__search-button">Ir</button>
         </form>
         <button class="header__action" type="button">Ingresar</button>
         <button class="header__action" type="button">
           Carrito
-          <span class="header__badge">0</span>
+          <span class="header__badge" id="cartCount">0</span>
         </button>
       </div>
     </div>
@@ -135,6 +137,7 @@
               <h3 class="card__title">Agua fría</h3>
               <p class="card__text">Tuberías y conexiones para redes de agua potable.</p>
               <a href="#" class="card__link">Ver productos</a>
+              <button class="card__button" type="button">Agregar al carrito</button>
             </div>
           </article>
 
@@ -149,6 +152,7 @@
               <h3 class="card__title">Agua caliente</h3>
               <p class="card__text">Resistentes al calor para duchas y termotanques.</p>
               <a href="#" class="card__link">Ver productos</a>
+              <button class="card__button" type="button">Agregar al carrito</button>
             </div>
           </article>
 
@@ -165,6 +169,7 @@
               <h3 class="card__title">Desagüe</h3>
               <p class="card__text">Tubos, codos y tees para sistemas sanitarios.</p>
               <a href="#" class="card__link">Ver productos</a>
+              <button class="card__button" type="button">Agregar al carrito</button>
             </div>
           </article>
 
@@ -181,6 +186,7 @@
               <h3 class="card__title">Accesorios</h3>
               <p class="card__text">Grifos, llaves y complementos para tu baño y cocina.</p>
               <a href="#" class="card__link">Ver productos</a>
+              <button class="card__button" type="button">Agregar al carrito</button>
             </div>
           </article>
 
@@ -198,8 +204,11 @@
               <h3 class="card__title">Eléctrica</h3>
               <p class="card__text">Cajas, canaletas y accesorios para instalaciones.</p>
               <a href="#" class="card__link">Ver productos</a>
+              <button class="card__button" type="button">Agregar al carrito</button>
             </div>
           </article>
+
+          <p class="categories__empty" id="emptyMessage" hidden>No se encontraron productos.</p>
         </div>
       </div>
     </section>
@@ -233,8 +242,8 @@
             <p class="cta__text">Cuéntanos qué materiales necesitas y te respondemos el mismo día.</p>
           </div>
           <div class="cta__buttons">
-            <a href="#" class="button button--white">Solicitar cotización</a>
-            <a href="#" class="button button--outline">Escribir por WhatsApp</a>
+            <a href="mailto:ventas@emporio.com?subject=Cotización" class="button button--white">Solicitar cotización</a>
+            <a href="https://wa.me/59170000000" target="_blank" rel="noopener" class="button button--outline">Escribir por WhatsApp</a>
           </div>
         </div>
       </div>
@@ -250,11 +259,11 @@
       <div class="footer__column">
         <h4 class="footer__title">Productos</h4>
         <ul class="footer__list">
-          <li><a href="#" class="footer__link">Agua fría</a></li>
-          <li><a href="#" class="footer__link">Agua caliente</a></li>
-          <li><a href="#" class="footer__link">Desagüe</a></li>
-          <li><a href="#" class="footer__link">Accesorios</a></li>
-          <li><a href="#" class="footer__link">Eléctrica</a></li>
+          <li><a href="#categorias" class="footer__link">Agua fría</a></li>
+          <li><a href="#categorias" class="footer__link">Agua caliente</a></li>
+          <li><a href="#categorias" class="footer__link">Desagüe</a></li>
+          <li><a href="#categorias" class="footer__link">Accesorios</a></li>
+          <li><a href="#categorias" class="footer__link">Eléctrica</a></li>
         </ul>
       </div>
       <div class="footer__column">
