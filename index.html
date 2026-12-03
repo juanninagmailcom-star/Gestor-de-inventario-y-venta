@@ -71,12 +71,13 @@
       </nav>
 
       <div class="header__actions">
-        <form class="header__search" onsubmit="return false">
-          <input type="text" class="header__search-input" id="searchInput" placeholder="Buscar...">
+        <form class="header__search" id="searchForm">
+          <input type="text" class="header__search-input" id="searchInput" placeholder="Buscar productos..." autocomplete="off">
           <button type="submit" class="header__search-button">Ir</button>
         </form>
-        <button class="header__action" type="button">Ingresar</button>
-        <button class="header__action" type="button">
+        <span class="header__user" id="userName" hidden></span>
+        <button class="header__action" type="button" id="authButton">Ingresar</button>
+        <button class="header__action" type="button" id="cartButton">
           Carrito
           <span class="header__badge" id="cartCount">0</span>
         </button>
@@ -137,7 +138,6 @@
               <h3 class="card__title">Agua fría</h3>
               <p class="card__text">Tuberías y conexiones para redes de agua potable.</p>
               <a href="#agua-fria" class="card__link">Ver productos</a>
-              <button class="card__button" type="button">Agregar al carrito</button>
             </div>
           </article>
 
@@ -152,7 +152,6 @@
               <h3 class="card__title">Agua caliente</h3>
               <p class="card__text">Resistentes al calor para duchas y termotanques.</p>
               <a href="#agua-caliente" class="card__link">Ver productos</a>
-              <button class="card__button" type="button">Agregar al carrito</button>
             </div>
           </article>
 
@@ -169,7 +168,6 @@
               <h3 class="card__title">Desagüe</h3>
               <p class="card__text">Tubos, codos y tees para sistemas sanitarios.</p>
               <a href="#desague" class="card__link">Ver productos</a>
-              <button class="card__button" type="button">Agregar al carrito</button>
             </div>
           </article>
 
@@ -186,7 +184,6 @@
               <h3 class="card__title">Accesorios</h3>
               <p class="card__text">Grifos, llaves y complementos para tu baño y cocina.</p>
               <a href="#accesorios" class="card__link">Ver productos</a>
-              <button class="card__button" type="button">Agregar al carrito</button>
             </div>
           </article>
 
@@ -204,11 +201,10 @@
               <h3 class="card__title">Eléctrica</h3>
               <p class="card__text">Cajas, canaletas y accesorios para instalaciones.</p>
               <a href="#electrica" class="card__link">Ver productos</a>
-              <button class="card__button" type="button">Agregar al carrito</button>
             </div>
           </article>
 
-          <p class="categories__empty" id="emptyMessage" hidden>No se encontraron productos.</p>
+          <p class="categories__empty" id="emptyMessage" hidden></p>
         </div>
       </div>
     </section>
@@ -223,25 +219,29 @@
         <div class="products__group" id="agua-fria">
           <h3 class="products__title products__title--cold">Agua fría</h3>
           <div class="products__grid">
-            <article class="product">
+            <article class="product" data-query="PVC pipe">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Tubo PVC 1/2" x 6 m</h4>
               <p class="product__spec">Para redes de agua potable a presión.</p>
               <p class="product__price">Bs. 38</p>
               <button class="card__button" type="button">Agregar al carrito</button>
             </article>
-            <article class="product">
+            <article class="product" data-query="PVC elbow fitting">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Codo 90° 1/2"</h4>
               <p class="product__spec">Cambia la dirección de la tubería.</p>
               <p class="product__price">Bs. 3</p>
               <button class="card__button" type="button">Agregar al carrito</button>
             </article>
-            <article class="product">
+            <article class="product" data-query="PVC tee fitting">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Tee 1/2"</h4>
               <p class="product__spec">Permite sacar una derivación.</p>
               <p class="product__price">Bs. 4</p>
               <button class="card__button" type="button">Agregar al carrito</button>
             </article>
-            <article class="product">
+            <article class="product" data-query="pipe union fitting">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Unión universal 1/2"</h4>
               <p class="product__spec">Se desarma sin cortar el tubo.</p>
               <p class="product__price">Bs. 12</p>
@@ -253,25 +253,29 @@
         <div class="products__group" id="agua-caliente">
           <h3 class="products__title products__title--hot">Agua caliente</h3>
           <div class="products__grid">
-            <article class="product">
+            <article class="product" data-query="CPVC pipe">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Tubo CPVC 1/2" x 3 m</h4>
               <p class="product__spec">Resiste altas temperaturas.</p>
               <p class="product__price">Bs. 45</p>
               <button class="card__button" type="button">Agregar al carrito</button>
             </article>
-            <article class="product">
+            <article class="product" data-query="CPVC elbow">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Codo CPVC 90° 1/2"</h4>
               <p class="product__spec">Para duchas y termotanques.</p>
               <p class="product__price">Bs. 5</p>
               <button class="card__button" type="button">Agregar al carrito</button>
             </article>
-            <article class="product">
+            <article class="product" data-query="CPVC tee fitting">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Tee CPVC 1/2"</h4>
               <p class="product__spec">Derivación para agua caliente.</p>
               <p class="product__price">Bs. 6</p>
               <button class="card__button" type="button">Agregar al carrito</button>
             </article>
-            <article class="product">
+            <article class="product" data-query="threaded pipe adapter fitting">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Adaptador CPVC a rosca</h4>
               <p class="product__spec">Une la tubería con grifos y llaves.</p>
               <p class="product__price">Bs. 7</p>
@@ -283,25 +287,29 @@
         <div class="products__group" id="desague">
           <h3 class="products__title products__title--sewer">Desagüe</h3>
           <div class="products__grid">
-            <article class="product">
+            <article class="product" data-query="PVC drain pipe">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Tubo desagüe 4" x 3 m</h4>
               <p class="product__spec">Para sistemas sanitarios y cloacales.</p>
               <p class="product__price">Bs. 85</p>
               <button class="card__button" type="button">Agregar al carrito</button>
             </article>
-            <article class="product">
+            <article class="product" data-query="PVC drain elbow 90 degree">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Codo 90° 4"</h4>
               <p class="product__spec">Cambia la dirección del desagüe.</p>
               <p class="product__price">Bs. 18</p>
               <button class="card__button" type="button">Agregar al carrito</button>
             </article>
-            <article class="product">
+            <article class="product" data-query="PVC sanitary tee">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Tee sanitaria 4"</h4>
               <p class="product__spec">Une dos líneas de desagüe.</p>
               <p class="product__price">Bs. 25</p>
               <button class="card__button" type="button">Agregar al carrito</button>
             </article>
-            <article class="product">
+            <article class="product" data-query="sink trap siphon">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Sifón 2"</h4>
               <p class="product__spec">Evita los malos olores en lavaderos.</p>
               <p class="product__price">Bs. 22</p>
@@ -313,25 +321,29 @@
         <div class="products__group" id="accesorios">
           <h3 class="products__title products__title--accessories">Accesorios</h3>
           <div class="products__grid">
-            <article class="product">
+            <article class="product" data-query="bathroom faucet chrome">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Grifo de lavamanos</h4>
               <p class="product__spec">Acabado cromado, con rosca de 1/2".</p>
               <p class="product__price">Bs. 60</p>
               <button class="card__button" type="button">Agregar al carrito</button>
             </article>
-            <article class="product">
+            <article class="product" data-query="ball valve">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Llave de paso 1/2"</h4>
               <p class="product__spec">Corta el agua de un solo giro.</p>
               <p class="product__price">Bs. 35</p>
               <button class="card__button" type="button">Agregar al carrito</button>
             </article>
-            <article class="product">
+            <article class="product" data-query="PTFE thread seal tape">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Cinta teflón</h4>
               <p class="product__spec">Sella las uniones roscadas.</p>
               <p class="product__price">Bs. 5</p>
               <button class="card__button" type="button">Agregar al carrito</button>
             </article>
-            <article class="product">
+            <article class="product" data-query="PVC cement solvent">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Pegamento PVC 125 ml</h4>
               <p class="product__spec">Para unir tubos y conexiones.</p>
               <p class="product__price">Bs. 28</p>
@@ -343,25 +355,29 @@
         <div class="products__group" id="electrica">
           <h3 class="products__title products__title--electric">Eléctrica</h3>
           <div class="products__grid">
-            <article class="product">
+            <article class="product" data-query="electrical box">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Caja rectangular</h4>
               <p class="product__spec">Para empotrar interruptores y tomas.</p>
               <p class="product__price">Bs. 6</p>
               <button class="card__button" type="button">Agregar al carrito</button>
             </article>
-            <article class="product">
+            <article class="product" data-query="cable raceway trunking">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Canaleta 20 x 10 mm</h4>
               <p class="product__spec">Oculta y protege los cables.</p>
               <p class="product__price">Bs. 15</p>
               <button class="card__button" type="button">Agregar al carrito</button>
             </article>
-            <article class="product">
+            <article class="product" data-query="electrical outlet duplex">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Tomacorriente doble</h4>
               <p class="product__spec">Con conexión a tierra.</p>
               <p class="product__price">Bs. 18</p>
               <button class="card__button" type="button">Agregar al carrito</button>
             </article>
-            <article class="product">
+            <article class="product" data-query="light switch">
+              <div class="product__media"><span class="product__placeholder">Cargando imagen...</span><img class="product__image" alt="" hidden></div>
               <h4 class="product__name">Interruptor simple</h4>
               <p class="product__spec">Para encender y apagar la luz.</p>
               <p class="product__price">Bs. 12</p>
@@ -478,9 +494,57 @@
       </div>
     </div>
     <div class="footer__bottom">
-      <p class="footer__copy">© 2026 Emporio. Todos los derechos reservados.</p>
+      <p class="footer__copy">© 2026 Emporio. Todos los derechos reservados. Imágenes de productos: Wikimedia Commons.</p>
     </div>
   </footer>
+
+  <dialog class="modal" id="authModal">
+    <div class="modal__box">
+      <button class="modal__close" type="button" id="authClose" aria-label="Cerrar">✕</button>
+      <h2 class="modal__title" id="authTitle">Ingresar</h2>
+      <p class="modal__notice" id="authNotice" hidden></p>
+
+      <form class="form" id="loginForm" novalidate>
+        <label class="form__label" for="loginEmail">Correo</label>
+        <input class="form__input" type="email" id="loginEmail" autocomplete="email">
+        <label class="form__label" for="loginPassword">Contraseña</label>
+        <input class="form__input" type="password" id="loginPassword" autocomplete="current-password">
+        <p class="form__error" id="loginError"></p>
+        <button class="button button--primary form__submit" type="submit">Ingresar</button>
+        <p class="form__switch">¿No tienes cuenta? <button class="form__link" type="button" id="showRegister">Regístrate</button></p>
+      </form>
+
+      <form class="form" id="registerForm" novalidate hidden>
+        <label class="form__label" for="registerName">Nombre</label>
+        <input class="form__input" type="text" id="registerName" autocomplete="name">
+        <label class="form__label" for="registerEmail">Correo</label>
+        <input class="form__input" type="email" id="registerEmail" autocomplete="email">
+        <label class="form__label" for="registerPassword">Contraseña</label>
+        <input class="form__input" type="password" id="registerPassword" autocomplete="new-password">
+        <span class="form__hint">Mínimo 6 caracteres, con letras y números.</span>
+        <label class="form__label" for="registerConfirm">Repite la contraseña</label>
+        <input class="form__input" type="password" id="registerConfirm" autocomplete="new-password">
+        <p class="form__error" id="registerError"></p>
+        <button class="button button--primary form__submit" type="submit">Crear cuenta</button>
+        <p class="form__switch">¿Ya tienes cuenta? <button class="form__link" type="button" id="showLogin">Ingresa</button></p>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog class="modal" id="cartModal">
+    <div class="modal__box">
+      <button class="modal__close" type="button" id="cartClose" aria-label="Cerrar">✕</button>
+      <h2 class="modal__title">Tu carrito</h2>
+      <div class="cart__list" id="cartList"></div>
+      <div class="cart__footer" id="cartFooter" hidden>
+        <p class="cart__total">Total <strong id="cartTotal">Bs. 0</strong></p>
+        <div class="cart__actions">
+          <button class="button cart__clear" type="button" id="cartClear">Vaciar</button>
+          <button class="button button--primary" type="button" id="cartCheckout">Finalizar compra</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
 
   <script src="script.js"></script>
 </body>
